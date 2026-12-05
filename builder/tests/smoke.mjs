@@ -91,7 +91,7 @@ try {
   assert.deepEqual(results.page_errors, []);
   assert.deepEqual(results.http_errors.filter((e) => !e.url.includes("definitely-not-a-route")), []);
   const externalOrigins = [...new Set(results.external.map((u) => new URL(u).origin))];
-  const OWN_ORIGINS = ["https://live.zuchiangmai.app", "https://osodaomeet.opensourceorchestra.org", "https://lang.opensourceorchestra.org"]; // our LIVE PIT widget · OSO theater TV · ʻŌlelo language bridge
+  const OWN_ORIGINS = ["https://live.zuchiangmai.app", "https://osodaomeet.opensourceorchestra.org", "https://lang.opensourceorchestra.org", "https://frames.opensourceorchestra.org"]; // our LIVE PIT widget · OSO theater TV · ʻŌlelo language bridge · Open Source Orchestra Frames
   assert.deepEqual(externalOrigins.filter((o) => !OWN_ORIGINS.includes(o)), ["https://zu-chiangmai-schedule.shakaverse.workers.dev"]);
   results.external_origins = externalOrigins;
   check("zero console/page errors; only the schedule-Worker external origin");

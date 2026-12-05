@@ -99,7 +99,7 @@ try {
   check("reduced motion: static market-hall, toggle hidden");
   await context.close();
   assert.deepEqual(results.console_errors, []); assert.deepEqual(results.page_errors, []); assert.deepEqual(results.http_errors, []);
-  const OWN_HOSTS = ["zu-chiangmai-schedule.shakaverse.workers.dev", "live.zuchiangmai.app", "osodaomeet.opensourceorchestra.org", "lang.opensourceorchestra.org"]; // schedule Worker + LIVE PIT transponder + OSO theater TV + ʻŌlelo language bridge (all ours)
+  const OWN_HOSTS = ["zu-chiangmai-schedule.shakaverse.workers.dev", "live.zuchiangmai.app", "osodaomeet.opensourceorchestra.org", "lang.opensourceorchestra.org", "frames.opensourceorchestra.org"]; // schedule Worker + LIVE PIT transponder + OSO theater TV + ʻŌlelo language bridge + Open Source Orchestra Frames (all ours)
   const ext = results.external.filter((u) => !OWN_HOSTS.some((h) => u.includes(h)));
   assert.deepEqual(ext, []);
   check("zero console/page/HTTP errors; no external runtime except our own hosts (schedule Worker, LIVE PIT widget, theater TV, ʻŌlelo language bridge)");
