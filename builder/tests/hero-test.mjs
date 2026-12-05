@@ -66,7 +66,7 @@ try {
   await page.goto(base, { waitUntil: "networkidle" });
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   const bg = await page.locator("[data-photo-bg].is-active").evaluate((e) => e.style.backgroundImage);
-  assert.match(bg, /market-hall-1440\.webp/);
+  assert.match(bg, new RegExp(`(${EXPECT_IDS.join("|")})-1440\\.webp`)); // any reviewed hero at 1440 — the shuffle may already have advanced while networkidle waited for the frame (5 Dec 2026)
   await axe(page, `${label}-desktop`);
   await page.screenshot({ path: `${out}/${label}-desktop-1280x800.png` });
   check("desktop: backdrop uses 1440 derivative, axe clean, no overflow");
