@@ -73,7 +73,10 @@ try {
   await pit.goto(new URL("pit/", base).href, { waitUntil: "networkidle" });
   assert.equal(await pit.locator("[data-recording]").count(), 29);
   assert.equal(await pit.locator(".start-grid > li").count(), 10);
-  assert.equal(await pit.locator("iframe").count(), 0);
+  // No embedded media/player iframes in PIT. Exclude our own first-party Open Source Orchestra Frames
+  // 0×0 radio-travel bridge (`iframe[data-osof-bridge]` → frames.opensourceorchestra.org/state.html), which
+  // frames.js now mounts on every door (live zuchiangmai.app/pit/ already carries it since Dec 2026).
+  assert.equal(await pit.locator("iframe:not([data-osof-bridge])").count(), 0);
   assert.equal(await pit.locator("#native-audio").getAttribute("src"), null);
   assert.equal(await pit.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   await axe(pit, "production-pit-mobile");

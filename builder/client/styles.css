@@ -25,3 +25,21 @@
 @media(max-width:360px){.select-grid{grid-template-columns:1fr}.range-filters button{padding:8px 10px}.site-header nav{gap:8px}.hero-actions{flex-direction:column}.hero-actions .button{width:100%}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 @media print{.site-header nav,.hero-actions,.controls,.refresh-cluster,.save-button,.pit-invitation,dialog,.toast{display:none!important}body{background:white;color:black}.hero,.season-wrap,.agenda-shell,.sources{margin:20px auto}.hero{grid-template-columns:1fr}.hero-art{display:none}.event-card{box-shadow:none;border:1px solid #aaa;break-inside:avoid}.sources,.care{color:black;background:white}.source-health small,.canonical-links span,.sources>p{color:#333}.day-group>h3{color:#563b16}.nojs-event-details{display:block!important}}
+/* Three warm homes welcome band (Peps · 4C · Open Source Orchestra) — in-flow inside .photo-hero */
+.homes-band{position:relative;z-index:1;grid-column:1/-1;margin-top:28px;padding:22px 24px 24px;background:#0d282e;border:1px solid rgba(244,200,118,.34);border-radius:22px;color:var(--paper);min-width:0}
+.homes-band-head{margin:0 0 16px}
+.homes-band-head .eyebrow{margin:0 0 6px;color:var(--gold);font-size:10.5px}
+.homes-band h2{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.2vw,34px);line-height:1.15;margin:0 0 7px;color:var(--paper);letter-spacing:-.02em}
+.homes-band-sub{margin:0;font-size:13px;color:#c7d8d2}
+.homes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.homes-card{display:flex;flex-direction:column;gap:9px;min-width:0;background:var(--paper);color:var(--ink);border:1px solid #d8ccb0;border-radius:16px;padding:18px 20px}
+.homes-top{display:flex;align-items:center;gap:10px}
+.homes-emoji{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#e3ecdd;font-size:21px;flex:none}
+.homes-kind{font-size:11px;font-weight:700;color:#3d5750}
+.homes-card h3{font-family:var(--serif);font-size:21px;line-height:1.22;margin:0;font-weight:700}
+.homes-card h3 a{color:#0d3f38;text-decoration:underline;text-decoration-color:#b99349;text-underline-offset:4px}
+.homes-card h3 a:hover{color:#062923;text-decoration-color:#0d3f38}
+.homes-card p{margin:0;font-size:13.5px;line-height:1.5;color:#2d4844}
+@media(max-width:900px){.homes-band{padding:20px 18px;margin-top:8px}.homes-grid{grid-template-columns:1fr;gap:12px}}
+@media(max-width:600px){.homes-band{padding:18px 14px;border-radius:18px}.homes-card{padding:15px 16px}}
+@media print{.homes-band{display:none!important}}

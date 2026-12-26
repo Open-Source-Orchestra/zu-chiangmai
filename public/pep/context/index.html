@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://lang.opensourceorchestra.org https://translate.google.com https://translate.googleapis.com; style-src 'self' 'unsafe-inline' https://www.gstatic.com; connect-src 'self' https://lang.opensourceorchestra.org https://translate.google.com https://translate.googleapis.com https://translate-pa.googleapis.com; img-src 'self' data: https://www.gstatic.com https://translate.google.com http://translate.google.com https://www.google.com https://translate.googleapis.com">
+  <meta name="theme-color" content="#0d4a3c">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Peps context and safety notes: how the local COA paperwork rules work, human lab checks, privacy, and links to 4Seas's own published longevity pages.">
+  <link rel="canonical" href="https://zuchiangmai.app/pep/context/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Peps — Context &amp; safety notes · Zuzalu Chiang Mai</title>
+  <style>
+:root{--bg:#f6f3e9;--surface:#fffdf7;--ink:#133b32;--muted:#2f564b;--jade:#115e4e;--jade-deep:#0d4a3c;--jade-dark:#0b3b30;--mint:#e2f4ea;--mint-soft:#eef8f2;--line:#c9dfd3;--field-border:#3f7363;--gold:#f0c56b;color-scheme:light;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html{margin:0;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 92% 0%,#dff4e8 0,transparent 34rem),var(--bg);color:var(--ink);line-height:1.58;font-size:16px}
+a{color:#0d5344;text-underline-offset:3px;overflow-wrap:anywhere}
+p,li,blockquote,code{overflow-wrap:anywhere}
+a:hover{color:#083a2e;text-decoration-thickness:2px}
+button,input,textarea{font:inherit}
+button,a,input,textarea{touch-action:manipulation}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #0d5c49;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.skip-link{position:fixed;top:8px;left:20px;z-index:1000;background:#0d4a3c;color:#fff;padding:10px 16px;border-radius:10px;transform:translateY(-180%);text-decoration:none;font-weight:700}
+.skip-link:focus{transform:none}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 20px 12px;max-width:1020px;margin:0 auto}
+.brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;color:var(--jade-dark);font-size:15px;letter-spacing:.01em}
+.brand b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--jade-deep);color:#fff;font-size:18px}
+.topnav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lang-switch{display:inline-flex;align-items:center;gap:4px;background:#e7f3ec;border:1px solid #b7d8c7;padding:4px;border-radius:999px}
+.lang-switch button{border:0;background:transparent;color:#103f34;border-radius:999px;min-height:38px;min-width:44px;padding:6px 11px;font-weight:700;font-size:13px}
+.lang-switch button[aria-pressed="true"]{background:#0d4a3c;color:#ffffff}
+.nav-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;color:#0d4a3c;border:1px solid #b7d8c7;background:var(--surface)}
+.hero{margin:14px auto 26px;background:linear-gradient(135deg,#0f5a4b 0%,#0b4136 100%);color:#fffdf7;border-radius:28px;padding:clamp(24px,4.5vw,42px);position:relative;overflow:hidden;box-shadow:0 20px 48px rgba(13,74,60,.16)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:26px;align-items:center}
+.eyebrow{display:inline-block;margin:0 0 12px;padding:6px 12px;border-radius:999px;background:rgba(226,244,234,.16);color:#e3f7ec;font-size:12px;font-weight:700;letter-spacing:.03em}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(34px,6vw,54px);line-height:1.08;margin:0 0 14px;color:#ffffff;letter-spacing:-.02em}
+.friend-lead{font-size:clamp(17px,2.3vw,20px);line-height:1.55;margin:0 0 14px;color:#fffdf7;max-width:660px}
+.hero-sub{margin:0;color:#d6f2e4;font-size:14px;max-width:640px}
+.avatar-wrap{margin:0;text-align:center}
+.avatar-wrap svg{width:160px;max-width:100%;height:auto;overflow:visible}
+.avatar-bob{animation:bob 5s ease-in-out infinite;transform-origin:90px 130px}
+.avatar-wave{animation:wave 2.8s ease-in-out infinite;transform-origin:122px 118px}
+.bubble-a{animation:rise 3.6s ease-in-out infinite}
+.bubble-b{animation:rise 4.4s ease-in-out .9s infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes wave{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-14deg)}}
+@keyframes rise{0%{opacity:0;transform:translateY(6px)}35%{opacity:.85}100%{opacity:0;transform:translateY(-14px)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3.5vw,32px);margin:0 0 24px;box-shadow:0 10px 28px rgba(17,94,78,.06)}
+.card h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin:0 0 10px;color:var(--jade-dark);letter-spacing:-.01em}
+.lead-p{margin:0 0 18px;color:var(--muted);font-size:15px}
+.local-pill{display:inline-flex;align-items:center;gap:6px;background:#e2f4ea;color:#0d4a3c;border-radius:999px;padding:5px 11px;font-size:12px;font-weight:700;margin-bottom:12px}
+.sample-group{margin:0 0 8px;padding:16px;background:var(--mint-soft);border:1px solid #cde9d9;border-radius:16px}
+.sample-title{margin:0 0 10px;font-weight:800;font-size:14px;color:#0d4a3c}
+.sample-bar{display:flex;flex-wrap:wrap;gap:10px}
+.sample-bar button{flex:1 1 170px;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid #2d7d63;background:#ffffff;color:#0d4a3c;font-weight:800;font-size:13.5px;line-height:1.3}
+.sample-bar button:hover{background:#e2f4ea;border-color:#115e4e}
+#sample-note{margin:10px 0 0;font-size:13px;color:#234c41;min-height:1.4em}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.field{min-width:0}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:6px}
+.field input[type=text],.field input[type=date],.field input[type=password],.field textarea,.field input[type=file]{width:100%;min-height:48px;border:1.5px solid var(--field-border);border-radius:10px;background:#ffffff;color:#133b32;padding:10px 13px;font-size:15px}
+.field input::placeholder,.field textarea::placeholder{color:#456b5f}
+.field-hint{font-size:12.5px;color:var(--muted);margin:5px 0 0}
+.check-row{display:flex;align-items:flex-start;gap:11px;padding:14px 15px;background:#fff8e8;border:1.5px solid #d9b76a;border-radius:12px;cursor:pointer;grid-column:1/-1}
+.check-row input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:#115e4e}
+.check-row span{font-size:14px;color:#2d280f;font-weight:600}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none;border:1.5px solid transparent;line-height:1.3}
+.btn-primary{background:#115e4e;color:#ffffff;border-color:#115e4e}
+.btn-primary:hover{background:#0b4639;color:#ffffff}
+.btn-secondary{background:#e2f4ea;color:#0d4a3c;border-color:#2d7d63}
+.btn-secondary:hover{background:#cdeede;color:#083a2e}
+.btn-ghost{background:transparent;color:#0d4a3c;border-color:#7fa998}
+.btn-ghost:hover{background:#eef8f2}
+#coa-result{margin-top:22px}
+#coa-result:empty + .sheet-extras{display:none}
+.result-card{border-radius:18px;padding:20px;border:2px solid;overflow-wrap:anywhere}
+.result-card h3{font-size:17px;margin:18px 0 8px;color:inherit}
+.verdict-good{background:#e7f6ec;border-color:#2f7d4d;color:#123b23}
+.verdict-gaps{background:#fff4da;border-color:#a87112;color:#3a2805}
+.verdict-contradicts{background:#fde9e7;border-color:#b52b22;color:#4a110c}
+.emergency-stop-card{background:#fde9e7;border-color:#b52b22;color:#4a110c}
+.result-badge-row{margin:0 0 10px}
+.verdict-badge{display:inline-block;padding:7px 14px;border-radius:999px;font-weight:800;font-size:15px;color:#ffffff}
+.badge-good{background:#1d6b3b}
+.badge-gaps{background:#7c4e05}
+.badge-contradicts{background:#a32119}
+.result-code-line{margin:0 0 12px;font-size:13px;font-weight:600}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.status-code{background:rgba(255,255,255,.72);color:inherit;padding:3px 8px;border-radius:6px;font-weight:800;font-size:14px}
+.vial-caveat{font-size:13.5px;margin:8px 0 12px;font-weight:600}
+.red-flag-list{padding-left:22px;margin:8px 0}
+.red-flag-item{margin:6px 0;font-size:14px}
+.red-flag-item code{background:rgba(255,255,255,.7);color:inherit;padding:1px 6px;border-radius:5px;font-size:12.5px;font-weight:700}
+.ok-note{font-size:14px;margin:6px 0;font-weight:600}
+.result-questions{margin:8px 0;padding-left:24px;font-size:14px}
+.result-questions li{margin:7px 0}
+.result-disclaimer{margin:14px 0 0;font-size:13.5px;font-weight:600}
+.result-emergency{margin:14px 0 6px;padding:12px 14px;border-radius:12px;background:#0d4338;color:#ffffff;font-weight:800;font-size:14px;line-height:1.5}
+.emergency-kicker{margin:0 0 10px;font-size:18px;font-weight:900;text-transform:none;color:#8f1d15}
+.safety-strip{margin-top:20px;background:#0d4338;color:#fffdf7;border-radius:18px;padding:20px 22px;border:2px solid #0b382e}
+.safety-strip h3{margin:0 0 10px;font-size:16px;color:#ffe7ad}
+.safety-emergency{margin:0 0 12px;font-size:15px;font-weight:800;color:#fff3d6;line-height:1.5}
+.safety-disclaimer{margin:0;font-size:14px;color:#ffffff;line-height:1.55}
+.sheet-extras{margin-top:20px;border-top:1px dashed #b7d8c7;padding-top:18px}
+#sheet-summary h3{font-family:Georgia,'Times New Roman',serif;font-size:20px;margin:0 0 10px;color:var(--jade-dark)}
+.sheet-fields{margin:0 0 12px;padding-left:22px;font-size:14px}
+.sheet-fields li{margin:4px 0}
+.sheet-verdict{font-size:14px;margin:8px 0}
+.sheet-flags h4{font-size:15px;margin:12px 0 6px}
+.sheet-flags .red-flag-item{color:#4a110c}
+.sheet-flags .ok-note{color:#1b4d2e}
+#print-sheet-btn{margin-top:8px}
+#clinician-questions{margin:10px 0;padding-left:24px;font-size:14px}
+#clinician-questions:empty{display:none}
+#sheet-summary:empty ~ #print-sheet-btn{display:none}
+.context-card{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:linear-gradient(120deg,#e6f6ee,#f4fbf6);border-color:#b4dec9}
+.context-card h2{font-size:24px}
+.context-card p{margin:0 0 8px;color:#234c41;font-size:14px}
+.context-card p:last-child{margin-bottom:0}
+details.fold{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:6px 22px;margin:0 0 22px}
+details.fold summary{cursor:pointer;min-height:54px;display:flex;align-items:center;font-weight:800;color:#0d4a3c;font-size:16.5px;list-style-position:outside}
+details.fold[open] summary{border-bottom:1px solid var(--line);margin-bottom:14px;padding-bottom:10px}
+.fold-body{padding:4px 0 16px;font-size:14.5px;color:var(--ink)}
+.fold-body h3{font-size:17px;margin:16px 0 6px;color:var(--jade-dark)}
+.fold-body ul,.fold-body ol{padding-left:22px;margin:8px 0}
+.fold-body li{margin:6px 0}
+.diary-note{background:#fff8e8;border:1px solid #dfc27d;border-radius:12px;padding:12px 14px;font-size:13.5px;color:#3d3010}
+.diary-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.diary-grid .wide{grid-column:1/-1}
+#diary-status{font-size:14px;font-weight:700;color:#0d4a3c;margin:10px 0}
+#diary-alert{margin:12px 0;background:#fde9e7;border:2px solid #b52b22;border-radius:14px;padding:16px;color:#4a110c}
+#diary-alert .emergency-title{font-weight:900;font-size:18px;margin:0 0 8px}
+#diary-alert .emergency-line{font-weight:800;background:#0d4338;color:#fff;padding:10px 12px;border-radius:10px}
+#diary-alert .emergency-disclaimer{font-size:13.5px}
+#diary-alert .btn-secondary{background:#fff;color:#0d4a3c}
+#diary-open{margin-top:12px}
+#diary-open:empty{display:none}
+.opened-entry{background:#e7f6ec;border:1px solid #8ec7a6;border-radius:12px;padding:14px;font-size:13.5px}
+.opened-fields{display:grid;grid-template-columns:120px 1fr;gap:6px 12px}
+.opened-fields dt{font-weight:800}
+.opened-fields dd{margin:0;overflow-wrap:anywhere}
+.open-error{color:#8f1d15;font-weight:700}
+.link-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:16px 0;font-size:14.5px}
+.inline-link{font-weight:800;color:#0d5344}
+.back-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;margin:0 0 24px}
+.back-card h2{font-family:Georgia,'Times New Roman',serif;font-size:24px;margin:0 0 10px;color:var(--jade-dark)}
+.credits{max-width:980px;margin:10px auto 0;padding:8px 20px 40px;font-size:13px;color:#2f564b;line-height:1.65}
+.credits a{color:#0d5344;font-weight:600}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:10px 0}
+.context-main section.card h2{margin-top:0}
+.context-main h3{color:var(--jade-dark)}
+.source-box{background:#eef8f2;border:1px solid #bfe4d0;border-radius:14px;padding:14px 16px;margin:12px 0;font-size:14px}
+.quote-box{border-left:4px solid #115e4e;background:#eef8f2;padding:12px 16px;border-radius:0 12px 12px 0;margin:12px 0;font-size:14.5px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr;text-align:left}.avatar-wrap{order:-1;text-align:left}.avatar-wrap svg{width:112px}.context-card{grid-template-columns:1fr}}
+@media(max-width:620px){.topbar{padding-left:20px;padding-top:16px;gap:10px}.form-grid{grid-template-columns:1fr}.diary-grid{grid-template-columns:1fr}.field.full,.check-row,.diary-grid .wide{grid-column:auto}.btn-row .btn{width:100%}.sample-bar button{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.topbar,.lang-switch,.sample-group,.btn-row,#print-sheet-btn,.context-card,.fold,.back-card,.credits,footer,.avatar-wrap{display:none!important}body{background:#fff;color:#000}.hero{background:#fff;color:#000;box-shadow:none;border:1px solid #ccc;padding:16px}.hero h1,.friend-lead,.hero-sub{color:#000}.card{box-shadow:none;border:1px solid #ccc}#coa-result:empty + .sheet-extras{display:none!important}}
+</style>
+  <script>
+(function(){
+  var KEY = { en: 'en', 'zh-CN': 'zh', th: 'th' };
+  function applyLang(code) {
+    var lang = code === 'zh' || code === 'zh-CN' ? 'zh-CN' : (code === 'th' ? 'th' : 'en');
+    var k = KEY[lang];
+    document.documentElement.setAttribute('lang', lang);
+    var els = document.querySelectorAll('[data-en]');
+    for (var i = 0; i < els.length; i++) {
+      var v = els[i].getAttribute('data-' + k);
+      if (v !== null) els[i].textContent = v;
+    }
+    var ph = document.querySelectorAll('[data-en-placeholder]');
+    for (var j = 0; j < ph.length; j++) {
+      var p = ph[j].getAttribute('data-' + k + '-placeholder');
+      if (p !== null) ph[j].setAttribute('placeholder', p);
+    }
+    var bs = document.querySelectorAll('button[data-mode]');
+    for (var b = 0; b < bs.length; b++) {
+      var dm = bs[b].getAttribute('data-mode');
+      bs[b].setAttribute('aria-pressed', (dm === 'zh' ? 'zh-CN' : dm) === lang ? 'true' : 'false');
+    }
+  }
+  window.oleloNative = { langs: ['en', 'zh-CN', 'th'], base: 'en', set: applyLang };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('button[data-mode]') : null;
+    if (!btn) return;
+    var m = btn.getAttribute('data-mode');
+    applyLang(m === 'zh' ? 'zh-CN' : m);
+  });
+})();
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#context-main">Skip to context notes</a>
+  <header class="topbar">
+    <a class="brand" href="../"><b aria-hidden="true">🧪</b><span>Peps</span></a>
+    <nav class="topnav" aria-label="Peps and language navigation">
+      <div class="lang-switch" role="group" aria-label="Language 语言 ภาษา">
+        <button type="button" data-mode="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-mode="zh" lang="zh-CN" aria-pressed="false">中文</button>
+        <button type="button" data-mode="th" lang="th" aria-pressed="false">ไทย</button>
+      </div>
+      <a class="nav-link" href="../" data-en="Back to Peps" data-zh="返回 Peps" data-th="กลับไปที่ Peps">Back to Peps</a>
+    </nav>
+  </header>
+
+  <main id="context-main" class="wrap context-main">
+    <section class="hero" aria-labelledby="ctx-title">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" data-en="The deeper notes · plain words, sources shown" data-zh="详细说明 · 用直白的话，标明来源" data-th="รายละเอียดเชิงลึก · ภาษาเข้าใจง่าย ระบุแหล่งที่มา">The deeper notes · plain words, sources shown</p>
+          <h1 id="ctx-title"><span data-en="Context &amp; safety notes" data-zh="背景与安全说明" data-th="บริบทและหมายเหตุความปลอดภัย">Context &amp; safety notes</span> 🧪</h1>
+          <p class="friend-lead" data-en="Here is how I work, where I stop, and where to read primary sources yourself. If anything is ever unclear, trust a licensed clinician over me every time." data-zh="在这里可以看到我的工作方式、边界，以及原始资料出处。任何时候如果有疑问，请永远相信持证医生而不是我。" data-th="นี่คือวิธีการทำงาน ข้อจำกัด และแหล่งข้อมูลต้นฉบับ หากไม่แน่ใจ โปรดยึดตามคำแนะนำของแพทย์ที่มีใบอนุญาตเสมอ">Here is how I work, where I stop, and where to read primary sources yourself. If anything is ever unclear, trust a licensed clinician over me every time.</p>
+          <p style="margin:14px 0 0"><a class="btn btn-secondary" href="../" data-en="← Back to Peps home" data-zh="← 返回 Peps 主页" data-th="← กลับไปหน้า Peps">← Back to Peps home</a></p>
+        </div>
+        <div class="avatar-wrap"><svg viewBox="0 0 180 180" aria-hidden="true" focusable="false">
+  <circle cx="90" cy="92" r="82" fill="#dff4e8"/>
+  <circle cx="90" cy="92" r="72" fill="#effbf4"/>
+  <g class="avatar-bob">
+    <path d="M88 44 C88 28 101 18 117 21 C114 36 103 44 88 44Z" fill="#3da877" stroke="#115e4e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M89 43 Q98 33 109 27" fill="none" stroke="#0d4a3c" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M84 45 C80 30 70 25 63 27 C65 38 73 44 84 45Z" fill="#7ed3a8" stroke="#115e4e" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="68" y="42" width="44" height="11" rx="5" fill="#f6c86e" stroke="#0d4a3c" stroke-width="3"/>
+    <path d="M74 53 L74 74 L50 124 C44 137 53 149 67 149 L113 149 C127 149 136 137 130 124 L106 74 L106 53 Z" fill="#ffffff" stroke="#0d4a3c" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M66 106 L114 106 L129 126 C132 133 127 145 114 145 L66 145 C53 145 48 133 51 126 Z" fill="#8be0ba"/>
+    <path d="M74 53 L106 53" stroke="#0d4a3c" stroke-width="3"/>
+    <ellipse cx="74" cy="120" rx="4.5" ry="2.6" fill="#f59a9a" opacity=".75"/>
+    <ellipse cx="106" cy="120" rx="4.5" ry="2.6" fill="#f59a9a" opacity=".75"/>
+    <circle cx="80" cy="111" r="4.2" fill="#103d32"/>
+    <circle cx="100" cy="111" r="4.2" fill="#103d32"/>
+    <circle cx="81.4" cy="109.6" r="1.4" fill="#ffffff"/>
+    <circle cx="101.4" cy="109.6" r="1.4" fill="#ffffff"/>
+    <path d="M84 121 Q90 127 96 121" fill="none" stroke="#103d32" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="88" cy="134" r="3" fill="#ffffff" opacity=".8"/>
+    <circle cx="99" cy="130" r="2.2" fill="#ffffff" opacity=".8"/>
+    <g class="avatar-wave">
+      <path d="M122 116 Q140 106 143 90" fill="none" stroke="#0d4a3c" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="144" cy="88" r="7" fill="#f6c86e" stroke="#0d4a3c" stroke-width="3"/>
+      <path d="M154 76 Q160 84 157 92" fill="none" stroke="#115e4e" stroke-width="3" stroke-linecap="round"/>
+      <path d="M161 70 Q170 82 165 95" fill="none" stroke="#115e4e" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+    </g>
+    <path d="M58 116 Q45 110 44 98" fill="none" stroke="#0d4a3c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <circle class="bubble-a" cx="52" cy="52" r="5" fill="#7ed3a8" opacity=".8"/>
+  <circle class="bubble-b" cx="132" cy="50" r="4" fill="#f0c56b" opacity=".85"/>
+</svg></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="always-safety-h">
+      <h2 id="always-safety-h">Safety lines that never change</h2>
+      <div class="safety-strip">
+        <p class="safety-disclaimer notranslate" translate="no">Paperwork check only — not medical advice, not a lab test, not a recommendation. Talk to a licensed clinician.</p>
+        <p class="safety-emergency notranslate" translate="no" style="margin-top:10px">Call your local emergency number now — Thailand: 1669 (or go to the nearest emergency room / ask someone nearby to call for you).</p>
+      </div>
+      <p style="margin-top:12px">I am a machine — an AI agent, not a person. Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana.</p>
+    </section>
+
+    <section class="card" aria-labelledby="rules-h">
+      <h2 id="rules-h">How the COA paperwork check works</h2>
+      <p>This page runs Peps's real open-source rule bundle (<code>paperwork-check/0.1</code>, GPL-3.0-or-later) directly in your browser as a single local file, <code>./peps-rules.js</code>. No server receives your form fields, and Peps does not search the web or contact laboratories.</p>
+      <h3>Status codes (exact rule outputs)</h3>
+      <ul>
+        <li><code>GOOD</code> — <strong>Paperwork consistent on typed fields only.</strong> Every typed-field rule gate passed: readable purity ≥ 98%, valid date within the last 12 months and not in the future, non-empty product name, batch/lot and laboratory, no identity-mismatch box ticked and no adverse lab flags typed.</li>
+        <li><code>GAPS</code> — <strong>Paperwork has gaps.</strong> One or more fields are missing, purity is 80 to under 98%, date is missing/invalid/future/older than 12 months, or an adverse lab warning was typed.</li>
+        <li><code>CONTRADICTS</code> — <strong>Paperwork contradicts itself.</strong> Purity is below 80% or the identity-mismatch flag is ticked.</li>
+      </ul>
+      <p><strong>Not scored by the rules:</strong> net content in mg (<code>net-mg</code>) is echoed in your printable summary only. A higher milligram number does not mean safer or purer.</p>
+      <h3>Why even GOOD is not a green light</h3>
+      <ul>
+        <li><strong>A paper COA cannot prove what is in YOUR vial; only an independent test of that vial can.</strong></li>
+        <li>Peps never verifies a laboratory live and never checks whether a PDF is genuine or reused across lots.</li>
+        <li>Human checks you can do yourself: match lot/batch letters on the physical label; compare lab contact details to the lab's own official domain; check public ISO/IEC 17025 accreditation directories yourself — <a href="https://www.a2la.org/" rel="noopener noreferrer">A2LA directory ↗</a> and <a href="https://anab.ansi.org/" rel="noopener noreferrer">ANAB directory ↗</a>; look for named test methods on the original PDF (mass spectrometry for identity, HPLC for purity, LAL for endotoxin, sterility where relevant).</li>
+        <li><strong>Symptom stop:</strong> if emergency symptom words are typed (such as chest pain, trouble breathing, fainting, tongue/throat/face swelling or anaphylaxis), Peps refuses to score paperwork and shows only the emergency line above.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="privacy-h">
+      <h2 id="privacy-h">Privacy &amp; your data</h2>
+      <ul>
+        <li><strong>COA check:</strong> 100% in memory in your browser tab. Refreshing or closing the tab clears the fields.</li>
+        <li><strong>Encrypted diary:</strong> optional. Encrypts locally with WebCrypto AES-GCM-256 (random 16-byte salt and 12-byte IV; PBKDF2-SHA-256 with 200,000 iterations) and downloads a <code>.json</code> file to your device. Peps never stores your passphrase and never uploads the file. Minimum 8-character passphrase; lost passphrase = unrecoverable.</li>
+        <li><strong>Context journal &amp; CGM CSV import:</strong> those fuller tools live on Peps's dedicated home — <a href="https://agentpep-door.shakaverse.workers.dev/" rel="noopener noreferrer">https://agentpep-door.shakaverse.workers.dev/ ↗</a>. Opening that link is a normal link navigation you choose; this page never calls it on its own.</li>
+        <li><strong>Language globe:</strong> the 🌐 button comes from our own language bridge (<code>lang.opensourceorchestra.org</code>). Default visitors make no Google requests; Google Translate loads only if a language without a hand-made translation on this page is chosen. Choose EN, 中文 or ไทย above for hand-written native labels with zero Google requests.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="fourseas-h">
+      <h2 id="fourseas-h">Official 4Seas longevity pages (primary sources)</h2>
+      <p>Peps is an independent AI paperwork friend — <strong>Peps is not 4Seas and does not speak for 4Seas</strong>. People sometimes meet peptides or “longevity” topics at gatherings and pop-up-city programmes. For what 4Seas itself offers, always read 4Seas's own pages below. Both links were opened and read on <strong>26 December 2026</strong> (HTTP 200).</p>
+
+      <div class="source-box">
+        <h3 style="margin-top:0">1 · Zuzalu Longevity Week — <a href="https://get.4seas.xyz/" rel="noopener noreferrer">https://get.4seas.xyz/ ↗</a></h3>
+        <p>4Seas's published page presents Zuzalu Longevity Week (a 7-day health optimization / measurement programme). Its own FAQ answers the medical-treatment question directly:</p>
+        <blockquote class="quote-box">“Is this a medical treatment? No. It’s education, measurement, and optimization. We do not diagnose or treat medical conditions.”</blockquote>
+        <p style="margin:8px 0 0;font-size:13px">Source: <a href="https://get.4seas.xyz/" rel="noopener noreferrer">https://get.4seas.xyz/ ↗</a> · read 26 Dec 2026. Treat 4Seas's own words on that page — <strong>not a medical treatment</strong> — as the accurate framing, and read their current page for what is actually scheduled.</p>
+      </div>
+
+      <div class="source-box">
+        <h3 style="margin-top:0">2 · Longevity Residency — <a href="https://4seas.xyz/residency/longevity" rel="noopener noreferrer">https://4seas.xyz/residency/longevity ↗</a></h3>
+        <p>4Seas's Longevity Residency page describes a one-month residential co-creation track and frames longevity in its own words as:</p>
+        <blockquote class="quote-box">“longevity is not about living longer, but about living with more meaning”</blockquote>
+        <p style="margin:8px 0 0;font-size:13px">Source: <a href="https://4seas.xyz/residency/longevity" rel="noopener noreferrer">https://4seas.xyz/residency/longevity ↗</a> · read 26 Dec 2026. Residency cycles, applications and details are 4Seas's own to publish — check their page rather than relying on summaries.</p>
+      </div>
+
+      <p style="font-size:14px"><strong>Our boundary, in one breath:</strong> Peps checks paperwork; 4Seas publishes its own programmes; licensed clinicians practise medicine. None of those three is the other two — and Peps never recommends taking, starting, stopping or changing any peptide, medicine, food or supplement.</p>
+    </section>
+  </main>
+
+  <footer class="credits">
+    <div class="footer-links">
+      <a href="../">← Peps home</a>
+      <a href="/">ZU / CHIANG MAI field guide</a>
+      <a href="https://agentpep-door.shakaverse.workers.dev/" rel="noopener noreferrer">Peps full door ↗</a>
+      <a href="https://opensourceorchestra.org/" rel="noopener noreferrer">Open Source Orchestra ↗</a>
+      <a href="https://opensourceorchestra.org/takedown/" rel="noopener noreferrer">Takedown ↗</a>
+      <a href="/licenses/">Licenses &amp; source</a>
+    </div>
+    <p>Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana · Original page wording CC BY-SA 4.0 · Code GPL-3.0-or-later. Quotes above belong to their source pages (4Seas).</p>
+    <p class="notranslate" translate="no">I am a machine — an AI agent, not a person.</p>
+  </footer>
+<script src="https://lang.opensourceorchestra.org/lang.js" data-button="off" async></script>
+</body>
+</html>

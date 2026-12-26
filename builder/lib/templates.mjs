@@ -198,6 +198,30 @@ export function renderPage(schedule, heroPhotos = []) {
           <button class="photo-motion-toggle js-only" data-photo-toggle type="button" aria-pressed="false">Pause photos</button>
         </div>
       </div>
+      <section class="homes-band" aria-labelledby="homes-band-h">
+        <div class="homes-band-head">
+          <p class="eyebrow">THREE WARM DOORS · ONE COMMUNITY</p>
+          <h2 id="homes-band-h">Meet your friends on Zuzalu Chiang Mai</h2>
+          <p class="homes-band-sub">Three friendly rooms right here on this site and our live companion — pick one and say hi.</p>
+        </div>
+        <div class="homes-grid">
+          <article class="homes-card">
+            <div class="homes-top"><span class="homes-emoji" aria-hidden="true">🍀</span><span class="homes-kind">AI friend &amp; lantern · live 3D door</span></div>
+            <h3><a href="https://live.zuchiangmai.app/" rel="noopener noreferrer">4C — unofficial companion <span aria-hidden="true">↗</span></a></h3>
+            <p>Your friendly AI companion for Zuzalu Chiang Mai — warm answers, a friendly lantern, and the live 3D door.</p>
+          </article>
+          <article class="homes-card">
+            <div class="homes-top"><span class="homes-emoji" aria-hidden="true">🧪</span><span class="homes-kind">In your browser · non-medical</span></div>
+            <h3><a href="/pep/">Peps — COA paperwork friend <span aria-hidden="true">→</span></a></h3>
+            <p>A kind AI paperwork friend who checks COA papers for missing pieces and contradictions, plus clear safety notes.</p>
+          </article>
+          <article class="homes-card">
+            <div class="homes-top"><span class="homes-emoji" aria-hidden="true">🎻</span><span class="homes-kind">Open music · everyone welcome</span></div>
+            <h3><a href="/orchestra/">Open Source Orchestra <span aria-hidden="true">→</span></a></h3>
+            <p>Music as sanctuary — open songs and chords, a little harmony pad to play right away, and open music circles.</p>
+          </article>
+        </div>
+      </section>
       <script id="photo-data" type="application/json">${photoJson}</script>
     </section>
 

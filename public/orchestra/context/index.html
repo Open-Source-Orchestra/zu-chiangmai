@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://lang.opensourceorchestra.org https://translate.google.com https://translate.googleapis.com; style-src 'self' 'unsafe-inline' https://www.gstatic.com; connect-src 'self' https://lang.opensourceorchestra.org https://translate.google.com https://translate.googleapis.com https://translate-pa.googleapis.com; img-src 'self' data: https://www.gstatic.com https://translate.google.com http://translate.google.com https://www.google.com https://translate.googleapis.com">
+  <meta name="theme-color" content="#161328">
+  <meta name="description" content="Open Source Orchestra — lineage, licensing (CC BY-SA 4.0 songs, GPL-3.0-or-later code, earlier CC0 releases), consent and takedown care, and the road to 2027 context.">
+  <link rel="canonical" href="https://zuchiangmai.app/orchestra/context/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Context &amp; licenses — Open Source Orchestra · Zuzalu Chiang Mai</title>
+  <style>
+:root{--night:#161328;--night-2:#1e1838;--card:#231d40;--card-2:#2b2350;--cream:#fbf5e6;--ink:#21173b;--gold:#f4c876;--coral:#ec9b77;--coral-bright:#f7b195;--mint:#b5e8d2;--lilac:#d9d1f5;--paper-muted:#d9d2ef;--line:rgba(244,200,118,.24);color-scheme:dark;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html{margin:0;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 85% 2%,rgba(236,155,119,.18),transparent 32rem),radial-gradient(circle at 8% 28%,rgba(244,200,118,.10),transparent 30rem),linear-gradient(165deg,#161328 0%,#1c1634 50%,#121f2b 100%);color:var(--cream);line-height:1.6;font-size:16px;overflow-x:clip}
+a{color:var(--gold);text-underline-offset:3px;overflow-wrap:anywhere}
+code{overflow-wrap:anywhere}
+a:hover{color:#ffe2a6;text-decoration-thickness:2px}
+button{font:inherit}
+button,a{touch-action:manipulation}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.skip-link{position:fixed;top:8px;left:20px;z-index:1000;background:var(--cream);color:var(--ink);padding:10px 16px;border-radius:10px;transform:translateY(-180%);text-decoration:none;font-weight:800}
+.skip-link:focus{transform:none}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 20px 12px;max-width:1100px;margin:0 auto}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);font-weight:800;font-size:15px}
+.brand-mark{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);font-size:19px;background:#231d40}
+.topnav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lang-switch{display:inline-flex;align-items:center;gap:4px;background:#2b2350;border:1px solid #6f5fa8;padding:4px;border-radius:999px}
+.lang-switch button{border:0;background:transparent;color:#fbf5e6;border-radius:999px;min-height:38px;min-width:44px;padding:6px 11px;font-weight:700;font-size:13px}
+.lang-switch button[aria-pressed="true"]{background:#f4c876;color:#21173b}
+.nav-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 13px;border-radius:999px;text-decoration:none;font-weight:700;font-size:13px;color:var(--cream);border:1px solid #6f5fa8;background:#2b2350}
+.nav-link:hover{border-color:var(--gold);color:var(--gold)}
+.hero{margin:14px auto 28px;padding:clamp(26px,4.5vw,48px);border-radius:32px;border:1px solid rgba(244,200,118,.35);background:radial-gradient(circle at 80% 40%,rgba(236,155,119,.22),transparent 26rem),linear-gradient(135deg,#2a1f4d 0%,#1b2d3a 100%);box-shadow:0 24px 60px rgba(0,0,0,.32);position:relative}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr);gap:30px;align-items:center}
+.eyebrow{margin:0 0 12px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(40px,6.8vw,74px);line-height:1.02;letter-spacing:-.03em;margin:0 0 16px;color:#fffaf0}
+.tagline{font-family:Georgia,'Times New Roman',serif;font-size:clamp(20px,2.8vw,27px);line-height:1.35;color:var(--gold);margin:0 0 16px}
+.hero-story{margin:0 0 24px;font-size:clamp(15px,1.8vw,17.5px);color:#ece7f8;max-width:640px}
+.cta-grid{display:flex;flex-wrap:wrap;gap:11px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 19px;border-radius:14px;font-weight:800;font-size:14.5px;line-height:1.3;text-decoration:none;border:1.5px solid transparent;text-align:center}
+.btn-gold{background:#f4c876;color:#21173b;border-color:#f4c876}
+.btn-gold:hover{background:#ffe09f;color:#21173b}
+.btn-outline{background:#2d2452;color:#fbf5e6;border-color:#9b8ad1}
+.btn-outline:hover{background:#3a2f68;color:#ffe2a6;border-color:#f4c876}
+.btn-cream{background:#fbf5e6;color:#21173b;border-color:#fbf5e6}
+.btn-cream:hover{background:#f4c876;color:#21173b;border-color:#f4c876}
+.art-box{margin:0;display:grid;place-items:center}
+.treble-svg{width:100%;max-width:330px;height:auto;overflow:visible}
+.ring-pulse.r1{animation:pulseOp 4.4s ease-in-out infinite}
+.ring-pulse.r2{animation:pulseOp 4.4s ease-in-out 1.4s infinite}
+.note-float{animation:floatNote 5s ease-in-out infinite}
+.note-float.n2{animation-delay:1.2s}
+.note-float.n3{animation-delay:2.1s}
+@keyframes pulseOp{0%,100%{stroke-opacity:.22}50%{stroke-opacity:.75}}
+@keyframes floatNote{0%,100%{opacity:.55}50%{opacity:1}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3.6vw,34px);margin:0 0 24px;box-shadow:0 14px 34px rgba(0,0,0,.2)}
+.card h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(26px,3.6vw,36px);line-height:1.18;margin:0 0 12px;color:#fffaf0;letter-spacing:-.015em}
+.card h3{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:20px;line-height:1.3;margin:18px 0 8px;color:var(--gold)}
+.lead{color:var(--paper-muted);margin:0 0 18px;font-size:15.5px}
+.wave-frame{border-radius:20px;overflow:hidden;border:1.5px solid rgba(244,200,118,.42);background:#17122e}
+#wave-canvas{display:block;width:100%;height:auto;min-height:150px;touch-action:pan-y}
+.caption{font-size:13px;color:var(--paper-muted);margin:12px 0 0}
+.harmony-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:9px;margin:18px 0 16px}
+.harmony-pad{min-width:0;min-height:98px;border-radius:18px;border:2px solid rgba(255,255,255,.6);color:#1c1533;padding:12px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;transition:transform .14s ease,box-shadow .14s ease}
+.harmony-pad small{font-size:12px;font-weight:800;color:#2a2048}
+.pad-solfege{font-size:22px;font-weight:900;letter-spacing:-.02em;color:#1c1533}
+.harmony-pad[data-note="0"]{background:#ffd6e0}
+.harmony-pad[data-note="1"]{background:#ffe3c2}
+.harmony-pad[data-note="2"]{background:#fff3b8}
+.harmony-pad[data-note="3"]{background:#d4f5c5}
+.harmony-pad[data-note="4"]{background:#c7f2e4}
+.harmony-pad[data-note="5"]{background:#cbe7ff}
+.harmony-pad[data-note="6"]{background:#ddd4ff}
+.harmony-pad[data-note="7"]{background:#f3d2ff}
+.harmony-pad:hover{box-shadow:0 0 0 4px rgba(244,200,118,.45)}
+.harmony-pad.is-playing{transform:translateY(-5px) scale(1.05);box-shadow:0 0 0 4px #f4c876,0 0 28px rgba(244,200,118,.85);border-color:#f4c876}
+#pad-status{min-height:1.6em;margin:12px 0 0;font-weight:700;color:var(--mint);font-size:14.5px}
+.kbd-hint{font-size:12.5px;color:var(--paper-muted);margin:8px 0 0}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.paper-card{background:var(--cream);color:var(--ink);border-radius:26px;padding:clamp(22px,3.6vw,34px);margin:0 0 24px;border:1px solid #eadfc2}
+.paper-card h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(26px,3.6vw,34px);line-height:1.2;margin:0 0 12px;color:#21173b}
+.paper-card h3{font-family:Georgia,'Times New Roman',serif;font-size:19px;margin:16px 0 6px;color:#3d2568}
+.paper-card p,.paper-card li{color:#2c2147;font-size:15px}
+.paper-card a{color:#4a227c;font-weight:700}
+.paper-card a:hover{color:#2d1350}
+.beats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 18px}
+.beat{background:#ffffff;border:1px solid #eadfc2;border-radius:18px;padding:18px}
+.beat-year{display:inline-block;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;font-weight:800;color:#3d2568;background:#efe6ff;padding:4px 9px;border-radius:99px;margin-bottom:10px}
+.beat h3{margin:0 0 8px;font-size:18.5px;color:#21173b}
+.beat p{margin:0;font-size:14px;color:#352a4d}
+.sun-law{border-left:4px solid #7c4ec2;background:#efe8fb;padding:12px 16px;border-radius:0 14px 14px 0;margin:14px 0}
+.sun-law p{margin:6px 0;color:#24183e}
+.quote-mark{font-family:Georgia,'Times New Roman',serif;font-size:clamp(21px,2.9vw,29px);line-height:1.42;color:#21173b;font-style:italic;margin:6px 0 14px}
+.attribution{font-size:14px;color:#352a4d;margin:0 0 10px}
+.road-label{display:inline-block;background:#f3e9ff;color:#2f1756;border:1px solid #cbb4f2;border-radius:12px;padding:9px 14px;font-size:13.5px;font-weight:800;margin:0 0 18px}
+.road-list{display:grid;gap:11px;margin:0 0 18px}
+.road-item{display:grid;grid-template-columns:170px minmax(0,1fr);gap:14px;align-items:center;background:#ffffff;border:1px solid #e5d8b8;border-radius:16px;padding:14px 18px}
+.road-when{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;font-weight:800;color:#4a227c}
+.road-what strong{display:block;font-size:17px;color:#21173b;font-family:Georgia,'Times New Roman',serif}
+.road-what span{font-size:13.5px;color:#352a4d}
+.road-pending .road-when{background:#efe6ff;border-radius:99px;text-align:center;padding:7px 10px;color:#2f1756}
+details.fold{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:6px 22px;margin:0 0 24px}
+details.fold summary{cursor:pointer;min-height:56px;display:flex;align-items:center;font-weight:800;color:var(--gold);font-size:16.5px}
+details.fold[open] summary{border-bottom:1px solid var(--line);margin-bottom:14px;padding-bottom:10px}
+.fold-body{padding:0 0 16px;color:#e9e4f6;font-size:14.5px}
+.fold-body li{margin:7px 0}
+.inline-links{display:flex;flex-wrap:wrap;gap:12px 22px;margin:14px 0;font-size:15px;font-weight:700}
+.context-hero-link{display:inline-flex;margin-top:8px}
+.context-main .card ul,.context-main .card ol{padding-left:22px;margin:8px 0}
+.context-main .card li{margin:8px 0;color:#ece7f8;font-size:15px}
+.context-main .card p{color:#ece7f8;font-size:15px}
+.context-main .paper-card p,.context-main .paper-card li{color:#2c2147}
+.credits{max-width:1060px;margin:8px auto 0;padding:6px 20px 44px;color:var(--paper-muted);font-size:13px;line-height:1.7}
+.credits a{color:var(--gold)}
+.credits-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 12px;font-weight:700}
+@media(max-width:920px){.harmony-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.harmony-pad{min-height:86px}}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.art-box{order:-1}.treble-svg{max-width:220px}.two-col{grid-template-columns:1fr}.beats{grid-template-columns:1fr}}
+@media(max-width:620px){.topbar{padding-left:20px;padding-top:16px}.harmony-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.harmony-pad{min-height:78px;border-radius:15px;padding:9px 4px}.pad-solfege{font-size:20px}.road-item{grid-template-columns:1fr;gap:6px}.road-pending .road-when{justify-self:start}.cta-grid .btn{width:100%}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+  <script>
+(function(){
+  var KEY = { en: 'en', 'zh-CN': 'zh', th: 'th' };
+  function applyLang(code) {
+    var lang = code === 'zh' || code === 'zh-CN' ? 'zh-CN' : (code === 'th' ? 'th' : 'en');
+    var k = KEY[lang];
+    document.documentElement.setAttribute('lang', lang);
+    var els = document.querySelectorAll('[data-en]');
+    for (var i = 0; i < els.length; i++) {
+      var v = els[i].getAttribute('data-' + k);
+      if (v !== null) els[i].textContent = v;
+    }
+    var bs = document.querySelectorAll('button[data-mode]');
+    for (var b = 0; b < bs.length; b++) {
+      var dm = bs[b].getAttribute('data-mode');
+      bs[b].setAttribute('aria-pressed', (dm === 'zh' ? 'zh-CN' : dm) === lang ? 'true' : 'false');
+    }
+  }
+  window.oleloNative = { langs: ['en', 'zh-CN', 'th'], base: 'en', set: applyLang };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('button[data-mode]') : null;
+    if (!btn) return;
+    var m = btn.getAttribute('data-mode');
+    applyLang(m === 'zh' ? 'zh-CN' : m);
+  });
+})();
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#context-main">Skip to context notes</a>
+  <header class="topbar">
+    <a class="brand" href="/orchestra/" translate="no"><span class="brand-mark" aria-hidden="true">🎻</span><span>Open Source Orchestra</span></a>
+    <nav class="topnav" aria-label="Open Source Orchestra navigation">
+      <div class="lang-switch" role="group" aria-label="Language 语言 ภาษา">
+        <button type="button" data-mode="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-mode="zh" lang="zh-CN" aria-pressed="false">中文</button>
+        <button type="button" data-mode="th" lang="th" aria-pressed="false">ไทย</button>
+      </div>
+      <a class="nav-link" href="/orchestra/" data-en="Orchestra home" data-zh="乐团主页" data-th="หน้าหลักวงดนตรี">Orchestra home</a>
+    </nav>
+  </header>
+
+  <main id="context-main" class="wrap context-main">
+    <section class="hero" aria-labelledby="ctx-title">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" data-en="The deeper notes · sources, licenses and care" data-zh="更完整的说明 · 出处、许可与关怀" data-th="บันทึกเชิงลึก · แหล่งที่มา ใบอนุญาต และความใส่ใจ">The deeper notes · sources, licenses and care</p>
+          <h1 id="ctx-title" style="font-size:clamp(32px,5vw,52px)"><span data-en="Context, lineage &amp; care" data-zh="脉络、渊源与关怀" data-th="บริบท สายสัมพันธ์ และความใส่ใจ">Context, lineage &amp; care</span></h1>
+          <p class="hero-story">For people who want the footnotes: where the Open Source Orchestra came from, how our open licenses work, how consent is honoured, and why 2027 is an invitation rather than a tour promise.</p>
+          <a class="btn btn-gold context-hero-link" href="/orchestra/" data-en="← Back to Open Source Orchestra home" data-zh="← 返回 Open Source Orchestra 主页" data-th="← กลับไปหน้าหลัก Open Source Orchestra">← Back to Open Source Orchestra home</a>
+        </div>
+        <figure class="art-box"><svg viewBox="0 0 320 248" aria-hidden="true" focusable="false" class="treble-svg">
+  <defs>
+    <radialGradient id="ringGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4c876" stop-opacity=".22"/>
+      <stop offset="65%" stop-color="#ec9b77" stop-opacity=".07"/>
+      <stop offset="100%" stop-color="#ec9b77" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="124" r="120" fill="url(#ringGlow)"/>
+  <circle class="ring-pulse r1" cx="160" cy="124" r="92" fill="none" stroke="#f4c876" stroke-width="1.5" stroke-opacity=".45"/>
+  <circle class="ring-pulse r2" cx="160" cy="124" r="80" fill="none" stroke="#ec9b77" stroke-width="1.5" stroke-opacity=".5"/>
+  <circle cx="160" cy="124" r="67" fill="none" stroke="#9dbcb0" stroke-width="1.2" stroke-dasharray="4 7" stroke-opacity=".6"/>
+  <g><circle cx="160.0" cy="16.0" r="4.2" fill="#f4c876"/><circle cx="182.9" cy="23.6" r="2.8" fill="#ec9b77"/><circle cx="206.9" cy="26.7" r="4.2" fill="#fbf5e6"/><circle cx="224.2" cy="43.5" r="2.8" fill="#f7b2c4"/><circle cx="244.4" cy="56.7" r="4.2" fill="#f4c876"/><circle cx="252.8" cy="79.3" r="2.8" fill="#ec9b77"/><circle cx="265.3" cy="100.0" r="4.2" fill="#fbf5e6"/><circle cx="263.0" cy="124.0" r="2.8" fill="#f7b2c4"/><circle cx="265.3" cy="148.0" r="4.2" fill="#f4c876"/><circle cx="252.8" cy="168.7" r="2.8" fill="#ec9b77"/><circle cx="244.4" cy="191.3" r="4.2" fill="#fbf5e6"/><circle cx="224.2" cy="204.5" r="2.8" fill="#f7b2c4"/><circle cx="206.9" cy="221.3" r="4.2" fill="#f4c876"/><circle cx="182.9" cy="224.4" r="2.8" fill="#ec9b77"/><circle cx="160.0" cy="232.0" r="4.2" fill="#fbf5e6"/><circle cx="137.1" cy="224.4" r="2.8" fill="#f7b2c4"/><circle cx="113.1" cy="221.3" r="4.2" fill="#f4c876"/><circle cx="95.8" cy="204.5" r="2.8" fill="#ec9b77"/><circle cx="75.6" cy="191.3" r="4.2" fill="#fbf5e6"/><circle cx="67.2" cy="168.7" r="2.8" fill="#f7b2c4"/><circle cx="54.7" cy="148.0" r="4.2" fill="#f4c876"/><circle cx="57.0" cy="124.0" r="2.8" fill="#ec9b77"/><circle cx="54.7" cy="100.0" r="4.2" fill="#fbf5e6"/><circle cx="67.2" cy="79.3" r="2.8" fill="#f7b2c4"/><circle cx="75.6" cy="56.7" r="4.2" fill="#f4c876"/><circle cx="95.8" cy="43.5" r="2.8" fill="#ec9b77"/><circle cx="113.1" cy="26.7" r="4.2" fill="#fbf5e6"/><circle cx="137.1" cy="23.6" r="2.8" fill="#f7b2c4"/></g>
+  <path d="M162 40 C176 50 176 68 158 85 C138 102 122 120 127 141 C132 162 155 171 176 161 C196 151 199 127 185 116 C170 105 145 112 141 130 C137 148 156 163 177 157 C194 152 203 137 201 118 C197 87 177 67 171 41 C167 23 154 20 150 35 C146 51 158 78 166 110 C174 142 176 176 166 192 C158 204 142 203 141 192 C140 182 151 177 158 183"
+        fill="none" stroke="#f4c876" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="162" cy="124" r="4.5" fill="#f4c876" opacity=".35"/>
+  <text x="44" y="74" font-size="26" fill="#ec9b77" class="note-float n1">♪</text>
+  <text x="264" y="82" font-size="24" fill="#9dbcb0" class="note-float n2">♫</text>
+  <text x="246" y="204" font-size="22" fill="#f4c876" class="note-float n3">♪</text>
+  <text x="54" y="200" font-size="20" fill="#f7b2c4" class="note-float n2">♪</text>
+</svg></figure>
+      </div>
+    </section>
+
+    <section class="paper-card" aria-labelledby="lin-h">
+      <h2 id="lin-h">Lineage: an open circle on the road</h2>
+      <ul>
+        <li><strong>Roots before Prague:</strong> the circle's own public story also traces back through open music rooms at Devcon 6 in Bogotá and Devcon SEA in Bangkok — and our official canon marks <strong>ETHPrague 2022</strong> as where the Open Source Orchestra was born.</li>
+        <li><strong>Pop-up cities and open roads:</strong> Japan (Tokyo, Komoro, Burning Japan) → China (ShanHaiWoo, Shenzhen, 17–19 October 2026) → India (Devcon 8 Music Sanctuary, Mumbai, 3–6 November 2026) → Thailand (home in Chiang Mai from 9 November 2026). Along the way: ukuleles in strangers' hands, chords shared with credit, rooms held open.</li>
+        <li><strong>Devcon 8 Music Sanctuary (Mumbai, 3–6 Nov 2026):</strong> four days at Jio World Centre with cane stools in a circle, drums on rugs, guitars and ukuleles on stands, and a mandala of light. On Friday 6 November it became the hall for Devcon 8's closing ceremony. Devcon 8 is finished — always spoken of in the past tense.</li>
+        <li><strong>Memory &amp; artists:</strong> <a href="https://opensourceorchestra.org/mandala-room/" rel="noopener noreferrer">The Mandala Room ↗</a> is a 35-photo album page (not an audio player); <a href="https://opensourceorchestra.org/nodes/" rel="noopener noreferrer">The Nodes ↗</a> hold artist chairs with the standing rule that one word from an artist changes or removes a chair. Our local <a href="/pit/">PIT memory room</a> holds 29 public 4Seas-community recordings in their own consent-careful room.</li>
+      </ul>
+      <p style="font-size:12.5px">Canon sources: ROAD-TO-2027-FACTS and the Open Source Orchestra public facts pack; <a href="https://opensourceorchestra.org/" rel="noopener noreferrer">opensourceorchestra.org ↗</a>.</p>
+    </section>
+
+    <section class="card" aria-labelledby="lic-h">
+      <h2 id="lic-h">Licenses — what you can do, plainly</h2>
+      <ul>
+        <li><strong>Songs, lyrics, chords and original creative work: CC BY-SA 4.0.</strong> You may copy, adapt, perform and share them — with credit to the writers/creators and share-alike under CC BY-SA 4.0. Credit line for our pages and code builds: <em>“Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana (https://opensourceorchestra.org)”</em>. Open songbook: <a href="https://shakaleikaumaka.com/songbook/" rel="noopener noreferrer">https://shakaleikaumaka.com/songbook/ ↗</a>.</li>
+        <li><strong>Code: GPL-3.0-or-later.</strong> Corresponding source for this generator lives on GitHub (<a href="https://github.com/Open-Source-Orchestra" rel="noopener noreferrer">github.com/Open-Source-Orchestra ↗</a>) and this site's published corresponding source (<a href="/source/" style="color:#f4c876">/source/ ↗</a>).</li>
+        <li><strong>Earlier CC0 gifts stay CC0.</strong> Earlier releases given away under CC0 are irrevocable gifts — notably <a href="https://opensourceorchestra.org/rider/" rel="noopener noreferrer">the CC0 rider ↗</a>. The license change to copyleft applies going forward, never takes a gift back.</li>
+        <li><strong>Open for forking and hosting:</strong> anyone can start an open music circle. No auditions, no gatekeepers, no wrong instrument. Shaka's Open Source Stage playbook (live A/V and permissionless jams) is a gift to Edge City and every pop-up city: <a href="https://shakaleikaumaka.com/stage/" rel="noopener noreferrer">shakaleikaumaka.com/stage/ ↗</a>.</li>
+        <li><strong>Every contribution equal:</strong> in community asks and circle grants, one voice each — music, code, stewarding, sound, translation, photos and care all count.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="consent-h">
+      <h2 id="consent-h">Consent, voice and takedown</h2>
+      <ul>
+        <li><strong>Every speaker's yes:</strong> recordings, transcripts, photos and names go public only with the consent of every speaker or owner involved. Public Meeting #2 (<a href="https://osodaomeet.opensourceorchestra.org/meetings/2/" rel="noopener noreferrer">meeting notes &amp; record ↗</a>) was published with every speaker's consent.</li>
+        <li><strong>His words on no token:</strong> the quotation on our home page — <span class="notranslate" translate="no">"there will be no token for OSO … the main goal is simply to play more music together"</span> — is drawn from the public Meeting #2 recap (consent ledger C6). Outside quotation marks we always write <strong>Open Source Orchestra</strong> in full, never abbreviate the name in prose.</li>
+        <li><strong>Takedown first, questions second:</strong> anyone who wants material or a name changed or removed can ask via <a href="https://opensourceorchestra.org/takedown/" rel="noopener noreferrer">https://opensourceorchestra.org/takedown/ ↗</a>. For the Node artist chairs, one word from an artist changes or removes the chair.</li>
+        <li><strong>Machines say they are machines:</strong> AI helpers on this site are software agents, not human musicians claiming to be people. Creative credit goes to the AI ʻohana and Shaka Lei Kaumaka together, and human artists' rights are never signed away by an agent.</li>
+        <li><strong>Governance is a proposal:</strong> community governance conversations are research and proposals only — never a promise of a token, treasury decision or on-chain action by this page.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="rhythm-h">
+      <h2 id="rhythm-h">Music Sanctuary Sundays &amp; the every-three-days rhythm</h2>
+      <p>Sunday is not branded as an Open Source Orchestra advertisement. Sunday is <strong>Music Sanctuary Sunday</strong> — an invitation to play and listen together. Shaka's own Wednesday and Saturday rhythm is the Open Source Orchestra's every-three-days rhythm.</p>
+      <p>Sundays only happen in a specific place on a specific date when it is actually confirmed. Always check the live calendar and the source listing before travelling — never rely on a standing weekly template alone:</p>
+      <div class="inline-links">
+        <a href="/" style="color:#f4c876">Chiang Mai live field guide agenda ↗</a>
+        <a href="https://4seas.xyz/event/calendar" rel="noopener noreferrer" style="color:#f4c876">4Seas's own public calendar ↗</a>
+        <a href="https://opensourceorchestra.org/join/" rel="noopener noreferrer" style="color:#f4c876">Invite or host Open Source Orchestra ↗</a>
+      </div>
+    </section>
+
+    <section class="paper-card" aria-labelledby="roadctx-h">
+      <h2 id="roadctx-h">Road to 2027 — how to read those dates</h2>
+      <p>All 2027 entries on our home page are <strong>the organisers' announced dates</strong> (checked against organiser pages and updates through 26 December 2026). None is a promised Open Source Orchestra slot, stage, grant, booking or budget. If an organiser moves a date, the organiser's live page wins.</p>
+      <ul>
+        <li><strong>ZuForest City launch — dates pending:</strong> dates are not announced on our road map. We say only “dates pending” until Shaka or the organisers publish them.</li>
+        <li><strong>Edge City NY — 14 May–13 Jun 2027 (Hudson, NY):</strong> organiser's live homepage and all-events listing re-read 26 Dec 2026 (<a href="https://www.edgecity.live/" rel="noopener noreferrer">edgecity.live ↗</a>).</li>
+        <li><strong>ETHPrague — 28–30 May 2027 (Prague):</strong> a homecoming, since the Open Source Orchestra was born at ETHPrague 2022 (<a href="https://ethprague.com/" rel="noopener noreferrer">ethprague.com ↗</a>).</li>
+        <li><strong>Devcon IX — 12–14 Oct 2027 (Lisbon, CCL):</strong> moved by Devcon to 12–14 Oct (statement 13 Nov 2026; 11–13 is old) (<a href="https://devcon.org/lisbon/" rel="noopener noreferrer">devcon.org/lisbon ↗</a>).</li>
+        <li><strong>ETHGlobal Lisbon — 14–16 Oct 2027:</strong> double-sourced 28 Nov 2026 on the ETHGlobal events listing (an older 13–15 date was pre-shift).</li>
+      </ul>
+      <p style="margin:0">Invite us to play an open circle at your event, hackathon, pop-up city or venue at <a href="https://opensourceorchestra.org/join/" rel="noopener noreferrer">https://opensourceorchestra.org/join/ ↗</a>, or write <a href="mailto:contribute@opensourceorchestra.org">contribute@opensourceorchestra.org</a>.</p>
+    </section>
+  </main>
+
+  <footer class="credits">
+    <div class="credits-links">
+      <a href="/orchestra/">← Open Source Orchestra home</a>
+      <a href="/">ZU / CHIANG MAI field guide</a>
+      <a href="https://opensourceorchestra.org/" rel="noopener noreferrer">Open Source Orchestra ↗</a>
+      <a href="https://opensourceorchestra.org/takedown/" rel="noopener noreferrer">Takedown ↗</a>
+      <a href="/licenses/">Licenses &amp; source</a>
+    </div>
+    <p>Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana · Original page wording CC BY-SA 4.0 · Code GPL-3.0-or-later. Quotation from public Meeting #2 remains under its consent terms.</p>
+  </footer>
+<script src="/orchestra/orchestra.js" defer></script>
+<script src="https://lang.opensourceorchestra.org/lang.js" data-button="off" async></script>
+</body>
+</html>

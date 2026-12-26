@@ -113,3 +113,13 @@ Then use the preview's **Refresh sources** and verify `LIVE · READ-ONLY PROXY`,
 Original code: GPL-3.0-or-later; corresponding source is in the hosted `source/` directory. Original guide words and abstract SVG art: CC0 1.0. Third-party public schedule content remains its source owners' content and is not relicensed.
 
 No outreach, social announcement, archive submission, dreambook publishing, or Worker deploy/redeploy was performed by this builder. The parent separately deployed and verified the Worker version recorded above.
+
+## Friend homes (`/pep/`, `/orchestra/`, `/oso/`) — added 26 Dec 2026
+
+- Static pages live in `builder/pages/` (`pep/index.html`, `pep/context/index.html`, `pep/pep-page.js`, `pep/peps-rules.js` vendored GPL-3.0 rule bundle; `orchestra/index.html`, `orchestra/context/index.html`, `orchestra/orchestra.js`). Never hand-edit `public/pep/` or `public/orchestra/` — edit `builder/pages/` and run `build.mjs` (or copy the edited static files verbatim into the matching `public/` and `public/source/pages/` paths). `build.mjs` writes `public/oso/index.html` byte-identical to `orchestra/index.html` (canonical URL `https://zuchiangmai.app/orchestra/`).
+- These pages load only local scripts/styles plus `https://lang.opensourceorchestra.org/lang.js` with `data-button="off"`: the bridge handles `?olelo=` carry, `localStorage.olelo` and native `oleloNative` EN / 中文 / ไทย switching through our own in-flow buttons, with **zero floating globe** so nothing ever covers text on scroll (NO COVERED TEXT LAW). All COA checks, diary encryption and harmony-pad audio run locally in the browser with zero network calls during use.
+- Field guide home has `.homes-band` (rendered by `lib/templates.mjs`, styled in `client/styles.css`) right inside `.photo-hero` after `.hero-art`. Never give friend cards classes `event-card`, `milestone-card` or `clock-unconfirmed` (asserted counts in `smoke.mjs` / `hero-test.mjs`).
+- Test (Chromium + WebKit, axe WCAG 2.0/2.1 A/AA, COA GOOD/GAPS/CONTRADICTS + symptom stop + encrypted diary round-trip, harmony pad, language carry):
+  `node builder/tests/homes-test.mjs http://127.0.0.1:8812/ /tmp/zu-homes local`
+  For WebKit run with `source /workspace/webkit-libs/env.sh` and `TMPDIR` set; the script stubs `AudioContext` only for WebKit pad taps (container WPE GStreamer has no audio sink) and uses real Web Audio on Chromium.
+- `smoke.mjs` PIT check asserts zero embedded player iframes via `iframe:not([data-osof-bridge])` because `frames.js` (our first-party Frames door script) now mounts a 0×0 `state.html` radio-travel bridge iframe on every page including production `/pit/`.
